@@ -1,0 +1,62 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: Roboto;
+}
+@import url(" https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap&#039");
+
+.top {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  height: 56px;
+  gap: 48%;
+}
+.top p {
+  width: 700;
+  font-size: 18px;
+  line-height: 180%;
+  letter-spacing: 0%;
+  display: inline-block;
+  /* padding-left: 120px;
+  padding-top: 12px;
+  padding-bottom: 12px; */
+}
+.top ul {
+  list-style-type: none;
+  gap: 48px;
+  display: flex;
+  flex-direction: row;
+  /* padding-top: 14px;
+  padding-bottom: 14px;
+  padding-right: 120px; */
+}
+/* .section-one {
+  width: 100%;
+  height: 500px;
+  background-color: aqua;
+  display: flex;
+} */
+.contain {display: flex;
+flex-direction: row;
+width: 100%;
+  height: 500px;
+  background-color: aqua;
+  justify-content: space-between;
+}
+.text-area {
+  position: fixed;
+  background-color: salmon;
+  ;
+
+  width: 50%;
+  border: 1px;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-around;
+}
+
+
